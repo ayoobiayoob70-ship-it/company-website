@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salahudheen Ayyob | DevOps Engineer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand">salahudheen<span class="dot">.</span>devops</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme" title="Switch Theme">☀️</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="status-badge">
+          <span class="pulse"></span> DevOps Trainee @ Zoople Technologies
+        </div>
+        <h1>Building Reliable &amp; <span class="gradient-text">Containerized</span> Infrastructure.</h1>
+        <p class="hero-desc">
+          Hi, I'm <strong>Salahudheen Ayyob</strong>. I specialize in Linux administration, Docker containerization, CI/CD automation, and real-time infrastructure monitoring with Prometheus &amp; Grafana.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="terminal-card" aria-label="Developer Profile Summary">
+        <div class="terminal-header">
+          <span class="term-dot red"></span>
+          <span class="term-dot yellow"></span>
+          <span class="term-dot green"></span>
+          <span class="term-title">salahudheen@aws-ec2:~</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="output">Salahudheen Ayyob</p>
+          <p><span class="prompt">$</span> cat training.txt</p>
+          <p class="output">DevOps Engineering — Zoople Technologies</p>
+          <p><span class="prompt">$</span> docker ps --format "table {{.Names}}\t{{.Status}}"</p>
+          <p class="output">portfolio   Up &amp; Monitored (Prometheus + Grafana)</p>
+          <p><span class="prompt">$</span> <span class="cursor">_</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <span class="section-tag">01 / Profile</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am an aspiring DevOps Engineer currently pursuing practical cloud and infrastructure training at <strong>Zoople Technologies</strong>. My focus is on bridging software development and IT operations through automated, reproducible deployments.
+          </p>
+          <p>
+            From containerizing web applications with Nginx and Docker to automating builds with Jenkins and monitoring live AWS EC2 servers using Prometheus and Grafana, I enjoy building end-to-end production workflows.
+          </p>
+        </div>
+        <div class="highlights-card">
+          <h3>Core Focus Areas</h3>
+          <ul>
+            <li>Containerizing applications with Docker &amp; Nginx</li>
+            <li>CI/CD pipeline automation using Jenkins</li>
+            <li>Cloud deployment on AWS EC2 (Ubuntu Linux)</li>
+            <li>Server observability with Prometheus, Node Exporter &amp; Grafana</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <span class="section-tag">02 / Stack</span>
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Containers &amp; CI/CD</h3>
+          <div class="tags">
+            <span>Docker</span>
+            <span>Docker Hub</span>
+            <span>Jenkins</span>
+            <span>Nginx</span>
+            <span>Git &amp; GitHub</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Cloud &amp; Linux</h3>
+          <div class="tags">
+            <span>AWS EC2</span>
+            <span>Ubuntu Linux</span>
+            <span>Bash Scripting</span>
+            <span>SSH &amp; Security Groups</span>
+            <span>Systemd</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Monitoring &amp; Web</h3>
+          <div class="tags">
+            <span>Prometheus</span>
+            <span>Node Exporter</span>
+            <span>Grafana</span>
+            <span>HTML5 &amp; CSS3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <span class="section-tag">03 / Work</span>
+        <h2>Featured Project</h2>
+      </div>
+      <div class="project-featured">
+        <div class="project-info">
+          <span class="project-badge">End-to-End DevOps Pipeline</span>
+          <h3>Containerized Portfolio with CI/CD &amp; Server Monitoring</h3>
+          <p>
+            Built and deployed a responsive portfolio packaged inside a lightweight <code>nginx:alpine</code> Docker container on AWS EC2. Automated image builds and deployments via a <code>Jenkinsfile</code> pipeline and configured a dedicated monitoring server with Prometheus, Node Exporter, and Grafana to track live CPU, memory, and network health.
+          </p>
+          <div class="project-tech">
+            <span>Docker</span>
+            <span>Nginx</span>
+            <span>Jenkins</span>
+            <span>AWS EC2</span>
+            <span>Prometheus</span>
+            <span>Grafana</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com" target="_blank" rel="noopener" class="link-arrow">View on GitHub →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <span class="section-tag">04 / Connect</span>
+        <h2>Let's Work Together</h2>
+        <p>Open to DevOps internships, junior cloud roles, and collaborative infrastructure projects.</p>
+        <div class="contact-actions">
+          <button id="copy-email" class="btn btn-primary" data-email="salahudheen@example.com">
+            Copy Email Address
+          </button>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+        </div>
+        <p id="copy-feedback" class="copy-msg" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Salahudheen Ayyob. DevOps Trainee at Zoople Technologies.</p>
+      <p class="footer-sub">Deployed via Jenkins &amp; Docker | Monitored by Prometheus &amp; Grafana</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const toggleBtn = document.getElementById("theme-toggle");
+    const root = document.documentElement;
+    const savedTheme = localStorage.getItem("portfolio-theme") || "dark";
+    root.setAttribute("data-theme", savedTheme);
+    toggleBtn.textContent = savedTheme === "dark" ? "☀️" : "🌙";
+
+    toggleBtn.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+      toggleBtn.textContent = next === "dark" ? "☀️" : "🌙";
+    });
+
+    const copyBtn = document.getElementById("copy-email");
+    const feedback = document.getElementById("copy-feedback");
+    copyBtn.addEventListener("click", async () => {
+      const email = copyBtn.getAttribute("data-email");
+      try {
+        await navigator.clipboard.writeText(email);
+        feedback.textContent = `Copied ${email} to clipboard!`;
+        setTimeout(() => { feedback.textContent = ""; }, 3000);
+      } catch {
+        feedback.textContent = `Email: ${email}`;
+      }
+    });
+  </script>
+</body>
+</html>
